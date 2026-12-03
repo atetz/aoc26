@@ -9,4 +9,10 @@ void main() {
       test('sample $i', () => expect(part1(s.input), s.expected));
     }
   });
+
+  group('part 2', () {
+    for (final (i, s) in part2Samples.indexed) {
+      test('sample $i', () => expect(part2(s.input), s.expected));
+    }
+  });
 }
