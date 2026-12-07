@@ -11,6 +11,7 @@ dependencies:
   path: ^1.9.0
 
   args: any
+  collection: any
 dev_dependencies:
   lints: ^6.0.0
   test: ^1.25.6
